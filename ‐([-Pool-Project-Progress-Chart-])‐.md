@@ -1,5 +1,5 @@
 ### Welcome to the Prelude-in-C wiki! [Under Construction]
-* Handle both Edge Cases code logic (if **Ball** or **Cueball** is obstructing in rack position when **Reracking**)
+* ~~Handle both Edge Cases code logic (if **Ball** or **Cueball** is obstructing in rack position when **Reracking**)~~
 > // TODO: Handle edge case where lastBall interferes with rack spot (move to head spot)
 > 
 > // TODO: Handle edge case where cueBall interferes with rack spot (move to kitchen)
