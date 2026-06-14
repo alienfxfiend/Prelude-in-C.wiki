@@ -10,7 +10,10 @@
 * ~~[Cheat Mode Fix for Nine Ball]: Modify the Chea mode to add rules logic for Cheat Mode during Nine Ball (current player gets credited for Balls pocketed and Nine-Ball pocketed wins the game) In WM_KEYDOWN Similar to other game modes handling of Cheat Mode~~
 * Player SwitchTurns() should end sooner, that is, the balls should stop motion quicker —it's taking too long for the next Turn ! So make the balls come to rest quicker. Currently it takes almost 10 seconds for a turn to end (painfully slow.)
 * Improve **AI Aiming** Targeting Decision Making (Advanced Sophisticated Approach)
+* Worked on my Pool Project last night: Pool V70 (after 2 whole months) brings lots of goodies: SFX concurrency (Plays dozens of Sounds at Once Pro-Games-Grade!) using xAudio2, English Crosshair (todo: 3D Effect), Segments in PowerMeter (+ Filled Cobalt Blue Color), Progressbar In Splash Screen, CueStick Dropshadow, Motion Trail FX, Wooden Texture Table Rails
+* I found a website that supposedly cloned Yahoo Pool: it's neonparlor.com. Anyway, my Pool Project was better but I learnt a thing or two from their Pool Game NGL… It motivated me to improve my Wooden TableRails texture, Crosshair for the English Spin, Filled color for Power Gauge & segment blocks, & ofc the Motion Trail FX, also their CueStick had a Dropshadow effect. Forgot what the source of inspiration was for the ProgressBar animation in the Splash Screen, I think it was bloob.io or smth like that. Claude did the code for the ProgressBar animation but it was flickering, so Grok added Double Buffering & fixed it.
 
 ***
 
-* 10,022 lines of code (10k+) !
+* ~~10,022 lines of code (10k+) !~~
+* 15,258 lines of code (15k+) !
