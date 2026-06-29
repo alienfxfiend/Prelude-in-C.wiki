@@ -12,6 +12,13 @@
 * Improve **AI Aiming** Targeting Decision Making (Advanced Sophisticated Approach)
 * Worked on my Pool Project last night: Pool V70 (after 2 whole months) brings lots of goodies: SFX concurrency (Plays dozens of Sounds at Once Pro-Games-Grade!) using xAudio2, English Crosshair (todo: 3D Effect), Segments in PowerMeter (+ Filled Cobalt Blue Color), Progressbar In Splash Screen, CueStick Dropshadow, Motion Trail FX, Wooden Texture Table Rails
 * I found a website that supposedly cloned Yahoo Pool: it's neonparlor.com. Anyway, my Pool Project was better but I learnt a thing or two from their Pool Game NGL… It motivated me to improve my Wooden TableRails texture, Crosshair for the English Spin, Filled color for Power Gauge & segment blocks, & ofc the Motion Trail FX, also their CueStick had a Dropshadow effect. Forgot what the source of inspiration was for the ProgressBar animation in the Splash Screen, I think it was bloob.io or smth like that. Claude did the code for the ProgressBar animation but it was flickering, so Grok added Double Buffering & fixed it.
+* xAudio2 for many concurrent sounds playback using Hybrid Routing + 3D gorgeous radial gradient Balls in Balls Indicator + Smaller CueStick + Spin Indicator nudged left.
+* The Kitchen Line (yellow) should be delimited (drawn until but not past) by the inner-rim of the Pool Table, not draw the line over the inner-rim. Right now it's delimited by the Table Rails not by the inner-rim as it ideally should.
+* The Power Indicator notches should be vertically aligned with the Segments (each other).
+* Use scrollbar for displaying more options in Startup Dialog like "Use Splash Screen" & "Mute All Sounds" (on left not right column). & Multiplayer "Connect To IP" /w possible button in StartupDiag (these will have to be serialized) & then opens a child diag & also a console for log (leave it to Gemini to code.)
+* Balls in ball pocket indicator bar should be gorgeous 3D realistically rendering /w radial gradients like on the table and reflect the table balls 3D realism and not plain solid color only.
+* Unique avatars: 24 Characters to choose from ! Sprite Sheet from Lamborghini: American Challenge.
+* In-game Startup Dialog also centered on screen to reflect app launch behavior.
 
 ***
 
