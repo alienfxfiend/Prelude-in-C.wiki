@@ -23,7 +23,9 @@
 * ~~Bug: When playing a New Game, the "Trace Paths" lines (defined at "void DrawBallTrails") from the previous game is still visible on the Game Table during the Opening Break. It should be erased once after a Game Over and start of a new game!~~
 * ~~8-Ball Mode CPU Opponent Glitches: The CPU Opponent is making mistakes when shooting (misaiming and fouls) Each game after a few turns it messes up its aiming and hits the wrong balls then gets Fouls. Also one time it was using minimal shot strength which didn't even graze the ball. I think this is because it breaks clustered balls when there's no valid moves which is *good* but it targets the wrong clustered balls-type and then downward spirals into Fouls. Maybe this is because of our latest changes, because it may have been working before flawlessly! I noticed early on it Fouls and also after 1 Foul it usually snowballs into many consecutive Fouls then plays properly again —I was testing this on 8-Ball Mode.~~
 * ~~V73 added a Large Popup Overlay of the English Spin Indicator in the middle of the screen !~~
-* #1 "Scratch!" text instead of "Foul!" text when pocketing the CueBall #2 Percentage text below 'Shot Strength Meter' #3 In 8-Ball Mode the 'Balls Pocketed Indicator' should show 2 separate 7-Ball-Pod Indicators for each Player.
+* ~~I want you to implement the following 3 features: #1 Percentage text below 'Shot Strength Meter'.~~
+* ~~#2 "Scratch!" text instead of "Foul!" text when pocketing the CueBall.~~
+* ~~#3 In 8-Ball Mode the 'Balls Pocketed Indicator' should show 2 separate '7-Balls-Pods Indicators' for each Player.~~
 
 ***
 
