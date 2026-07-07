@@ -26,6 +26,7 @@
 * ~~#1 Percentage text below 'Shot Strength Meter'.~~
 * ~~#2 "Scratch!" text instead of "Foul!" text when pocketing the CueBall.~~
 * ~~#3 In 8-Ball Mode the 'Balls Pocketed Indicator' should show 2 separate '7-Balls-Pods Indicators' for each Player.~~
+* ~~#4 Pressing Escape hotkey should close Popup Overlay while Right-Click should be relegated to resetting it.~~
 
 ***
 
