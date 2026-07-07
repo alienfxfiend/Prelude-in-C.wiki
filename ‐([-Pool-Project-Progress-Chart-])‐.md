@@ -25,7 +25,7 @@
 * ~~V73 added a Large Popup Overlay of the English Spin Indicator in the middle of the screen !~~
 * ~~#1 Percentage text below 'Shot Strength Meter'.~~
 * ~~#2 "Scratch!" text instead of "Foul!" text when pocketing the CueBall.~~
-* ~~#3 In 8-Ball Mode the 'Balls Pocketed Indicator' should show 2 separate '7-Balls-Pods Indicators' for each Player.~~
+* ~~#3 In 8-Ball Mode the 'Balls Pocketed Indicator' should show 2 separate '7-Balls-Pods Indicators' for each Player (needs fixing! (to truly separate entities) without a mere gray color-overlay gap.)~~
 * ~~#4 Pressing Escape hotkey should close Popup Overlay while Right-Click should be relegated to resetting it.~~
 
 ***
