@@ -27,6 +27,7 @@
 * ~~#2 "Scratch!" text instead of "Foul!" text when pocketing the CueBall.~~
 * ~~#3 In 8-Ball Mode the 'Balls Pocketed Indicator' should show 2 separate '7-Balls-Pods Indicators' for each Player (needs fixing! (to truly separate entities) without a mere gray color-overlay gap.)~~
 * ~~#4 Pressing Escape hotkey should close Popup Overlay while Right-Click should be relegated to resetting it.~~
+* Check AI Opponent code logic recommend improvements in code and describe what you have modified. Also check Networked Game code logic whether it works in principle.
 
 ***
 
